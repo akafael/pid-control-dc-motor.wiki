@@ -1,8 +1,8 @@
 This project meet the following steps
 
-0. Specification
-1. Model
-2. Identification
-3. Project
-4. Simulation
-5. Laboratory Scale Experiment
+ 1. Specification
+ 2. Model
+ 3. Identification
+ 4. Project
+ 5. Simulation
+ 6. Laboratory Scale Experiment
